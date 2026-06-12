@@ -1,0 +1,9 @@
+{
+  "name": "MBO Live",
+  "description": "MBO Live: Premium live streaming, social hub, AI diagnostics, real-time transcription, and user leveling system styled with gold and purple glassmorphism.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
