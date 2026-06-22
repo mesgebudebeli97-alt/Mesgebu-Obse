@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 import { User, LiveRoom, DailyTask, ActivityFeedItem, Transaction } from "./types";
 import {
   initialLiveRooms,
@@ -1030,6 +1031,9 @@ export default function App() {
 
         </div>
       </nav>
+      
+      {/* Vercel Web Analytics */}
+      <Analytics />
     </div>
   );
 }
